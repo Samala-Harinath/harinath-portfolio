@@ -1,6 +1,6 @@
 export const personal = {
   name: "Harinath Samala",
-  title: "Frontend / Product Engineer",
+  title: "Frontend Developer",
   experienceLabel: "5.6 years",
   location: "Thane, Maharashtra, India",
   bio: [

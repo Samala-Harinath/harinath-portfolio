@@ -18,8 +18,7 @@ import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { HeroScene } from "@/components/ui/HeroScene";
 
 const ROLES = [
-  "Frontend engineer",
-  "Product engineer",
+  "Frontend developer",
   "Real-time systems",
   "React & Next.js",
 ];

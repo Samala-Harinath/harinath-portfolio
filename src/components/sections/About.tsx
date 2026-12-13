@@ -61,7 +61,7 @@ const highlights = [
 const metaItems = [
   { icon: MapPin,       text: personal.location },
   { icon: Calendar,     text: `${personal.experienceLabel} of experience` },
-  { icon: Briefcase,    text: "Frontend / Product Engineer" },
+  { icon: Briefcase,    text: personal.title },
   { icon: GraduationCap, text: `${personal.education.degree}, ${personal.education.year}` },
 ];
 

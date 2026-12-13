@@ -4,13 +4,12 @@ import { skillCategories } from "@/data/skills";
 
 export const siteTitle = `${personal.name} | ${personal.title}`;
 
-export const siteDescription = `Frontend engineer with ${personal.experienceLabel} of experience building real-time AI products, voice interfaces, and scalable web applications with React, Next.js, TypeScript, WebRTC and WebSockets.`;
+export const siteDescription = `Frontend developer with ${personal.experienceLabel} of experience building real-time AI products, voice interfaces, and scalable web applications with React, Next.js, TypeScript, WebRTC and WebSockets.`;
 
 export const siteKeywords = [
   ...new Set([
     personal.name,
-    "Frontend Engineer",
-    "Product Engineer",
+    "Frontend Developer",
     "React",
     "Next.js",
     "TypeScript",

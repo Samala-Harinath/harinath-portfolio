@@ -1,6 +1,6 @@
 # Harinath Samala — Portfolio
 
-Personal portfolio website for Harinath Samala, Frontend / Product Engineer.
+Personal portfolio website for Harinath Samala, Frontend Developer.
 
 Built with **Next.js 16 App Router**, **TypeScript**, and **Tailwind CSS v4**.
 
