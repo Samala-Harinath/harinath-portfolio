@@ -4,8 +4,8 @@
 
 Act as a senior product designer, UX engineer, and senior frontend
 developer. Build a polished, production-quality personal portfolio
-website for **Harinath Samala**, positioning him as a **Frontend /
-Product Engineer** with 5+ years of frontend development experience.
+website for **Harinath Samala**, positioning him as a **Frontend
+Developer** with 5+ years of frontend development experience.
 
 This is an implementation brief. Do not merely provide suggestions or a
 static mockup. Build the working website in the existing project (or
@@ -39,8 +39,8 @@ fix errors.
 
 ## Primary goal
 
-Help Harinath get shortlisted for experienced frontend engineering /
-product engineering roles.
+Help Harinath get shortlisted for experienced frontend engineering
+roles.
 
 The portfolio must quickly communicate that he can: - Build complex,
 production-quality frontend applications. - Turn product requirements
@@ -59,7 +59,7 @@ and engineering workflows.
 ## Brand positioning
 
 **Name:** Harinath Samala\
-**Professional title:** Frontend / Product Engineer\
+**Professional title:** Frontend Developer\
 **Experience:** 5+ years (confirm exact wording and dates before
 publication)\
 **Core stack:** React.js, Next.js, TypeScript, Tailwind CSS\
@@ -73,7 +73,7 @@ Suggested positioning statement:
 
 Suggested supporting copy:
 
-> I'm a Frontend / Product Engineer focused on building responsive
+> I'm a Frontend Developer focused on building responsive
 > applications, reusable interfaces, and real-time product experiences.
 > I enjoy turning complex requirements into reliable, user-friendly
 > software.
@@ -214,7 +214,7 @@ Harinath is and what he builds within a few seconds.
 
 Suggested content:
 
-Eyebrow: `FRONTEND / PRODUCT ENGINEER`
+Eyebrow: `FRONTEND DEVELOPER`
 
 Headline: `I build digital products that solve real-world problems.`
 
@@ -242,7 +242,7 @@ Purpose: give a concise professional overview.
 
 Suggested draft:
 
-> I'm Harinath Samala, a Frontend / Product Engineer with 5+ years of
+> I'm Harinath Samala, a Frontend Developer with 5+ years of
 > experience building modern web applications. My work focuses on React,
 > Next.js and TypeScript, with an emphasis on reusable architecture,
 > responsive interfaces, application performance, API integration and
@@ -408,7 +408,7 @@ qualitative outcomes honestly.
 
 ## 4.8 Engineering approach
 
-Create a compact section explaining how Harinath approaches product
+Create a compact section explaining how Harinath approaches frontend
 engineering.
 
 Possible themes: - Reusable component architecture. - Responsive and
@@ -536,7 +536,7 @@ content.
 ## SEO
 
 Implement: - Page title:
-`Harinath Samala | Frontend / Product Engineer` - A concise, unique meta
+`Harinath Samala | Frontend Developer` - A concise, unique meta
 description. - Open Graph title, description and image. - Twitter/X card
 metadata where appropriate. - Canonical URL using a configurable site
 URL. - `sitemap.ts`. - `robots.ts`. - Person and WebSite structured data
@@ -799,7 +799,7 @@ The website is complete only when:
 Create one obvious configuration/data location for these values:
 
 -   Display name: Harinath Samala
--   Professional title: Frontend / Product Engineer
+-   Professional title: Frontend Developer
 -   Experience label: 5+ years (confirm before publishing)
 -   Email: `TODO: ADD PROFESSIONAL EMAIL`
 -   LinkedIn: `TODO: ADD LINKEDIN URL`
@@ -829,8 +829,8 @@ Prioritize, in this order:
 4.  Accessibility and performance.
 5.  Subtle, high-quality interactions.
 
-Make the result feel custom-designed for an experienced Frontend /
-Product Engineer. Avoid a generic template look, excessive gradients,
+Make the result feel custom-designed for an experienced Frontend
+Developer. Avoid a generic template look, excessive gradients,
 oversized glassmorphism, random stock photos, fake statistics, and
 unnecessary animations.
 
